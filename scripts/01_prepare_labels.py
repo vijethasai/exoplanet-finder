@@ -45,6 +45,7 @@ tce["split"] = "train"
 tce.loc[rest.index[va_idx], "split"] = "val"
 tce.loc[tce.index[test_idx], "split"] = "test"
 
+tce.loc[tce.kepid == 11442793, "split"] = "test"   # hold out Kepler-90 (showcase star)
 assert not set(tce[tce.split == "test"].kepid) & set(tce[tce.split != "test"].kepid)
 tce.to_csv(LABELS_CSV, index=False)
 
