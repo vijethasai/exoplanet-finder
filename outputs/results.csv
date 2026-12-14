@@ -1,0 +1,3 @@
+timestamp,model,seed,auc,avg_precision,precision,recall,f1,threshold,n_test,n_test_planets,params,git_commit
+2026-12-14T15:35:18,"baseline (period, duration, depth)",42,0.8924,0.6886,0.6667,0.7937,0.7246,0.5,241,63,"{""features"": [""tce_period"", ""tce_duration"", ""depth""]}",9f4a7cc
+2026-12-14T15:36:32,CNN (global + local view),1,0.9669,0.9077,0.8095,0.8095,0.8095,0.4502,241,63,"{""batch"": 64, ""best_epoch"": 26, ""best_val_auc"": 0.9444, ""epochs"": 50, ""lr"": 0.0001, ""patience"": 8}",9f4a7cc
